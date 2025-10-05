@@ -2,6 +2,7 @@ package com.santiago.cuentasmovimientoservice.repository;
 
 import com.santiago.cuentasmovimientoservice.entity.Cuenta;
 import org.springframework.data.jpa.repository.JpaRepository;
+
 import java.util.List;
 import java.util.Optional;
 

@@ -4,11 +4,11 @@ import com.santiago.cuentasmovimientoservice.dto.MovimientoDTO;
 import com.santiago.cuentasmovimientoservice.entity.Cuenta;
 import com.santiago.cuentasmovimientoservice.entity.Movimiento;
 import com.santiago.cuentasmovimientoservice.service.MovimientoService;
+import org.modelmapper.ModelMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import org.modelmapper.ModelMapper;
 
 import java.util.List;
 import java.util.stream.Collectors;
